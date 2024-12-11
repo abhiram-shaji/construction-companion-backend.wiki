@@ -1,5 +1,3 @@
-If your app is named **`construction-companion-backend`**, Render will generate a public URL for it based on that name. Assuming Render has assigned a default subdomain, your base URL should look like:
-
 ```
 https://construction-companion-backend.onrender.com
 ```
